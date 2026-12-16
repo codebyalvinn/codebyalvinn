@@ -55,7 +55,7 @@ from LLM pipelines to macOS utilities to ESP32 boards.
 | Project | What it does | Built with |
 |---|---|---|
 | [**RedactSnap**](https://github.com/codebyalvinn/RedactSnap) | macOS menu bar app: one shortcut takes a screenshot and blurs emails, API keys, phone and card numbers on-device before copying it. | Swift · Apple Vision |
-| [**EmberLedger**](https://github.com/codebyalvinn/EmberLedger-Peatland-Fire-Early-Warning) | Offline-first early-warning demo for peatland fire risk in Central Kalimantan, combining weather, hotspots and forest-loss alerts. | Next.js · Node.js |
+| [**EmberLedger**](https://github.com/codebyalvinn/EmberLedger-Peatland-Fire-Early-Warning) | Offline-first early-warning demo for peatland fire risk in Central Kalimantan, combining weather, hotspots and forest-loss alerts. | Next.js · TypeScript · Tailwind · MapLibre |
 | [**AI WhatsApp Planner**](https://github.com/codebyalvinn/AI-Whatsapp-Planner) | WhatsApp bot that turns natural-language messages into tasks with an LLM and sends deadline reminders. | Node.js · PostgreSQL · LLM |
 | [**AI Ad Skipper**](https://github.com/codebyalvinn/AI-ad-detector) | Scrolls social media on an Android phone and detects and skips ads with Claude Vision. | Python · ADB · Claude |
 | [**Luma**](https://github.com/codebyalvinn/Luma) | Free, no-login web photo booth with 20+ templates; photos are processed in the browser. | HTML · CSS · JavaScript |
