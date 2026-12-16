@@ -1,82 +1,68 @@
-<h2>Hi There! I'am Alvin</h2>
-<img align='right' src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzY4b2ZyMDM1cHQ4emJtYjFtdXQ5NjIwbzN0NGpzeDZid29wejR2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zOvBKUUEERdNm/giphy.gif" width="300">
-<p>I love coffee</p>
+<div align="center">
 
-[![Instagram Follow](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mhavin_d)
+# Hi, I'm Alvin 👋
 
-### My Tech Essential
+**AI Engineer · Software Developer**
 
-#### Frontend Development
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+I build AI-powered products, native apps and the occasional hardware gadget,<br/>
+from LLM pipelines to macOS utilities to ESP32 boards.
 
-#### Mechatronics & IoT
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<a href="https://instagram.com/mhavin_d"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://github.com/codebyalvinn"><img src="https://img.shields.io/github/followers/codebyalvinn?style=flat-square&logo=github&label=Followers&color=181717" alt="GitHub followers" /></a>
 
-### Android
-<img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> 
+</div>
 
-#### Tools & Platforms
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+---
 
-### A little more about me...  
-```bash
-about.js
-```
-```javascript
-const alvin = {
-  name: "Muhamad Alvin Hidayat",
-  pronouns: ["he", "him"],
-  languages: ["JavaScript", "Python", "Dart", C++],
-  askMeAbout: [
-    "web development",
-    "mobile app development",
-    "embedded systems",
-    "IoT",
-    "Robotics"
-  ],
+### 🧠 What I'm focused on
 
-  technologies: {
-    frontend: {
-      frameworks: ["React"],
-      styling: ["Tailwind CSS", "Sass"],
-      uiLibraries: [
-        "Material UI"
-      ]
-    }
-    },
+- **Applied AI**: turning LLMs and vision models into tools people actually use, with structured outputs, agents and automation.
+- **Product engineering**: shipping full products end to end, from the API and database to the UI and the deploy.
+- **Native apps**: fast, private, on-device software for macOS.
+- **Embedded & IoT**: ESP32 and Arduino builds that talk to phones and the web.
 
-    mobile: {
-      android: ["React Native", "Dart"]
-    }
-  },
+### 🛠️ Tech stack
 
-abt: {
-currentFocus:"Building scalable AI products",
-funFact: "Most bugs disappear after a coffee"
-};
-```
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,swift,cpp&theme=dark" alt="Languages" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,postgres,redis&theme=dark" alt="Web" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=vercel,git,github,arduino,apple,linux&theme=dark" alt="Tools" />
+</p>
 
-**I Mostly Code in JavaScript** 
+**AI:** Claude API · LLM entity extraction · AI vision · Apple Vision OCR
 
-```text
-JavaScript               1 repo             █████░░░░░░░░░░░░░░░░░░░   20.00 % 
-TypeScript               1 repo             █████░░░░░░░░░░░░░░░░░░░   20.00 % 
-C++                      1 repo             █████░░░░░░░░░░░░░░░░░░░   20.00 % 
-Python                   1 repo             █████░░░░░░░░░░░░░░░░░░░   20.00 % 
-HTML                     1 repo             █████░░░░░░░░░░░░░░░░░░░   20.00 %
-```
+---
 
+### 🚀 Featured projects
 
-### Github Contribution
+| Project | What it does | Built with |
+|---|---|---|
+| [**RedactSnap**](https://github.com/codebyalvinn/RedactSnap) | macOS menu bar app: one shortcut takes a screenshot and blurs emails, API keys, phone and card numbers on-device before copying it. | Swift · Apple Vision |
+| [**EmberLedger**](https://github.com/codebyalvinn/EmberLedger-Peatland-Fire-Early-Warning) | Offline-first early-warning demo for peatland fire risk in Central Kalimantan, combining weather, hotspots and forest-loss alerts. | Next.js · Node.js |
+| [**AI WhatsApp Planner**](https://github.com/codebyalvinn/AI-Whatsapp-Planner) | WhatsApp bot that turns natural-language messages into tasks with an LLM and sends deadline reminders. | Node.js · PostgreSQL · LLM |
+| [**AI Ad Skipper**](https://github.com/codebyalvinn/AI-ad-detector) | Scrolls social media on an Android phone and detects and skips ads with Claude Vision. | Python · ADB · Claude |
+| [**Luma**](https://github.com/codebyalvinn/Luma) | Free, no-login web photo booth with 20+ templates; photos are processed in the browser. | HTML · CSS · JavaScript |
+| [**ESP32 Bike Computer**](https://github.com/codebyalvinn/ESP32-bike-computer-by-phone-GPS) | DIY bike computer that uses the phone's GPS and shows live ride stats on an ESP32 display. | C++ · ESP32 |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-  <img alt="Pacman Eat Contribution" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-</picture>
+---
 
+### 📊 GitHub stats
 
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=codebyalvinn&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codebyalvinn&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
+</div>
 
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=codebyalvinn&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</div>
 
-Last Updated on 25/07/2026 00:53:48 UTC
-<!--END_SECTION:waka-->
+---
+
+<div align="center">
+
+☕ *Powered by coffee. Most bugs disappear after one.*
+
+</div>
