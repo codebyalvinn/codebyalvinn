@@ -34,7 +34,7 @@ I'm an AI engineer who designs systems and builds products with AI. I focus on t
 | **macOS development** | <img src="https://skillicons.dev/icons?i=swift,apple&theme=dark" height="36" alt="Swift, macOS" /> |
 | **Android** | <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-1C1E24?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> |
 | **Mechatronics & IoT** | <img src="https://skillicons.dev/icons?i=cpp,arduino&theme=dark" height="36" alt="C++, Arduino" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> |
-| **Ship & collaborate** | <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" height="36" alt="Git, GitHub, Vercel, VS Code" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" height="36" alt="Git, GitHub, Linux, VS Code" /> <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" /> |
 
 ## Featured projects
 
