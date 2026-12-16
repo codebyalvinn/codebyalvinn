@@ -23,15 +23,30 @@ from LLM pipelines to macOS utilities to ESP32 boards.
 
 ### 🛠️ Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,swift,cpp&theme=dark" alt="Languages" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,postgres,redis&theme=dark" alt="Web" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=vercel,git,github,arduino,apple,linux&theme=dark" alt="Tools" />
-</p>
+**🤖 AI & automation**<br/>
+<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
+<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API" height="48" />
+<img src="https://img.shields.io/badge/LLM_Agents-111827?style=for-the-badge" alt="LLM agents" height="48" />
 
-**AI:** Claude API · LLM entity extraction · AI vision · Apple Vision OCR
+**🎨 Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,js,html,css&theme=dark" alt="Next.js, React, TypeScript, Tailwind CSS, JavaScript, HTML, CSS" />
+
+**⚙️ Backend & cloud**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,redis,aws,vercel,docker,java&theme=dark" alt="Node.js, PostgreSQL, Redis, AWS, Vercel, Docker, Java" />
+
+**🍎 macOS development**<br/>
+<img src="https://skillicons.dev/icons?i=swift,apple&theme=dark" alt="Swift, macOS" />
+
+**📱 Android**<br/>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" height="48" />
+<img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" height="48" />
+
+**🔌 Mechatronics & IoT**<br/>
+<img src="https://skillicons.dev/icons?i=cpp,arduino&theme=dark" alt="C++, Arduino" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" height="48" />
+
+**🧰 Tools & platforms**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,bash,vitest,vscode&theme=dark" alt="Git, GitHub, Linux, Bash, Vitest, VS Code" />
 
 ---
 
