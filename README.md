@@ -15,28 +15,26 @@ Building AI-powered products, native macOS apps and connected devices.
 
 ## About
 
-I'm an AI engineer and software developer who likes taking an idea all the way to a working product. Most of my recent work puts large language models and computer vision into practical tools: assistants that understand plain-language requests, automation that sees the screen, and apps that keep data private by processing it on-device.
-
-Alongside AI, I build full-stack web apps with Next.js and TypeScript, native macOS apps in Swift, and embedded projects with ESP32 and Arduino.
+I'm an AI engineer who designs systems and builds products with AI. I focus on the architecture: shaping the idea, deciding how the pieces fit together, and directing AI coding tools to build them across the whole stack. Most of my work puts large language models and computer vision into practical tools: assistants that understand plain-language requests, automation that sees the screen, and apps that keep data private by processing it on-device.
 
 **Focus areas**
 
 - **Applied AI:** LLM integrations, structured outputs, AI vision and automation
-- **Product engineering:** end-to-end web apps, from API and database to UI and deployment
-- **macOS development:** fast, private, native tools built with Swift
+- **System design:** turning ideas into clear architectures that AI and code can build on
+- **AI-assisted product building:** shipping complete web and desktop products with AI as my development partner
+- **macOS development:** private, native tools built with Swift
 - **Mechatronics & IoT:** microcontroller builds that connect to phones and the web
 
 ## Tech stack
 
 | Area | Tools |
 |---|---|
-| **AI & automation** | <img src="https://skillicons.dev/icons?i=py&theme=dark" height="36" alt="Python" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,js,html,css&theme=dark" height="36" alt="Next.js, React, TypeScript, Tailwind CSS, JavaScript, HTML, CSS" /> |
-| **Backend & cloud** | <img src="https://skillicons.dev/icons?i=nodejs,postgres,redis,aws,vercel,docker,java&theme=dark" height="36" alt="Node.js, PostgreSQL, Redis, AWS, Vercel, Docker, Java" /> |
+| **AI & automation** | <img src="https://skillicons.dev/icons?i=py&theme=dark" height="36" alt="Python" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/AI--assisted_development-111827?style=flat-square" alt="AI-assisted development" /> |
+| **Web** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" height="36" alt="Next.js, React, TypeScript, Tailwind CSS" /> |
 | **macOS development** | <img src="https://skillicons.dev/icons?i=swift,apple&theme=dark" height="36" alt="Swift, macOS" /> |
 | **Android** | <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-1C1E24?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> |
 | **Mechatronics & IoT** | <img src="https://skillicons.dev/icons?i=cpp,arduino&theme=dark" height="36" alt="C++, Arduino" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,bash,vitest,vscode&theme=dark" height="36" alt="Git, GitHub, Linux, Bash, Vitest, VS Code" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" height="36" alt="Git, GitHub, Linux, VS Code" /> <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" /> |
 
 ## Featured projects
 
