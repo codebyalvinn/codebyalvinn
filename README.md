@@ -49,7 +49,19 @@ Alongside AI, I build full-stack web apps with Next.js and TypeScript, native ma
 | [**Luma**](https://github.com/codebyalvinn/Luma) | No-login web photo booth with 20+ templates; all photo processing happens in the browser. | HTML · CSS · JavaScript |
 | [**ESP32 Bike Computer**](https://github.com/codebyalvinn/ESP32-bike-computer-by-phone-GPS) | Bike computer that uses the phone's GPS and shows live ride metrics on an ESP32 display. | C++ · ESP32 |
 
+## Right now
+
+- 🛠️ Shipping **RedactSnap**, a privacy-first screenshot tool for macOS
+- 🤖 Exploring how LLM agents can automate everyday workflows
+- ☕ Turning coffee into commits, one pull request at a time
+
 ## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codebyalvinn/codebyalvinn/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codebyalvinn/codebyalvinn/output/github-snake.svg" />
+  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/codebyalvinn/codebyalvinn/output/github-snake.svg" />
+</picture>
 
 <div align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=codebyalvinn&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true" alt="GitHub stats" />
