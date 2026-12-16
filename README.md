@@ -1,83 +1,57 @@
 <div align="center">
 
-# Hi, I'm Alvin 👋
+# Alvin
 
 **AI Engineer · Software Developer**
 
-I build AI-powered products, native apps and the occasional hardware gadget,<br/>
-from LLM pipelines to macOS utilities to ESP32 boards.
+Building AI-powered products, native macOS apps and connected devices.
 
-<a href="https://instagram.com/mhavin_d"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://github.com/codebyalvinn"><img src="https://img.shields.io/github/followers/codebyalvinn?style=flat-square&logo=github&label=Followers&color=181717" alt="GitHub followers" /></a>
+<a href="https://github.com/codebyalvinn"><img src="https://img.shields.io/github/followers/codebyalvinn?style=flat-square&logo=github&label=Followers&color=24292f" alt="GitHub followers" /></a>
+<a href="https://instagram.com/mhavin_d"><img src="https://img.shields.io/badge/Instagram-mhavin__d-24292f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
 
----
+<br/>
 
-### 🧠 What I'm focused on
+## About
 
-- **Applied AI**: turning LLMs and vision models into tools people actually use, with structured outputs, agents and automation.
-- **Product engineering**: shipping full products end to end, from the API and database to the UI and the deploy.
-- **Native apps**: fast, private, on-device software for macOS.
-- **Embedded & IoT**: ESP32 and Arduino builds that talk to phones and the web.
+I'm an AI engineer and software developer who likes taking an idea all the way to a working product. Most of my recent work puts large language models and computer vision into practical tools: assistants that understand plain-language requests, automation that sees the screen, and apps that keep data private by processing it on-device.
 
-### 🛠️ Tech stack
+Alongside AI, I build full-stack web apps with Next.js and TypeScript, native macOS apps in Swift, and embedded projects with ESP32 and Arduino.
 
-**🤖 AI & automation**<br/>
-<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API" height="48" />
-<img src="https://img.shields.io/badge/LLM_Agents-111827?style=for-the-badge" alt="LLM agents" height="48" />
+**Focus areas**
 
-**🎨 Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,js,html,css&theme=dark" alt="Next.js, React, TypeScript, Tailwind CSS, JavaScript, HTML, CSS" />
+- **Applied AI:** LLM integrations, structured outputs, AI vision and automation
+- **Product engineering:** end-to-end web apps, from API and database to UI and deployment
+- **macOS development:** fast, private, native tools built with Swift
+- **Mechatronics & IoT:** microcontroller builds that connect to phones and the web
 
-**⚙️ Backend & cloud**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,redis,aws,vercel,docker,java&theme=dark" alt="Node.js, PostgreSQL, Redis, AWS, Vercel, Docker, Java" />
+## Tech stack
 
-**🍎 macOS development**<br/>
-<img src="https://skillicons.dev/icons?i=swift,apple&theme=dark" alt="Swift, macOS" />
+| Area | Tools |
+|---|---|
+| **AI & automation** | <img src="https://skillicons.dev/icons?i=py&theme=dark" height="36" alt="Python" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,js,html,css&theme=dark" height="36" alt="Next.js, React, TypeScript, Tailwind CSS, JavaScript, HTML, CSS" /> |
+| **Backend & cloud** | <img src="https://skillicons.dev/icons?i=nodejs,postgres,redis,aws,vercel,docker,java&theme=dark" height="36" alt="Node.js, PostgreSQL, Redis, AWS, Vercel, Docker, Java" /> |
+| **macOS development** | <img src="https://skillicons.dev/icons?i=swift,apple&theme=dark" height="36" alt="Swift, macOS" /> |
+| **Android** | <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-1C1E24?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> |
+| **Mechatronics & IoT** | <img src="https://skillicons.dev/icons?i=cpp,arduino&theme=dark" height="36" alt="C++, Arduino" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,bash,vitest,vscode&theme=dark" height="36" alt="Git, GitHub, Linux, Bash, Vitest, VS Code" /> |
 
-**📱 Android**<br/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" height="48" />
-<img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" height="48" />
+## Featured projects
 
-**🔌 Mechatronics & IoT**<br/>
-<img src="https://skillicons.dev/icons?i=cpp,arduino&theme=dark" alt="C++, Arduino" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" height="48" />
-
-**🧰 Tools & platforms**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,bash,vitest,vscode&theme=dark" alt="Git, GitHub, Linux, Bash, Vitest, VS Code" />
-
----
-
-### 🚀 Featured projects
-
-| Project | What it does | Built with |
+| Project | Description | Stack |
 |---|---|---|
-| [**RedactSnap**](https://github.com/codebyalvinn/RedactSnap) | macOS menu bar app: one shortcut takes a screenshot and blurs emails, API keys, phone and card numbers on-device before copying it. | Swift · Apple Vision |
-| [**EmberLedger**](https://github.com/codebyalvinn/EmberLedger-Peatland-Fire-Early-Warning) | Offline-first early-warning demo for peatland fire risk in Central Kalimantan, combining weather, hotspots and forest-loss alerts. | Next.js · TypeScript · Tailwind · MapLibre |
-| [**AI WhatsApp Planner**](https://github.com/codebyalvinn/AI-Whatsapp-Planner) | WhatsApp bot that turns natural-language messages into tasks with an LLM and sends deadline reminders. | Node.js · PostgreSQL · LLM |
-| [**AI Ad Skipper**](https://github.com/codebyalvinn/AI-ad-detector) | Scrolls social media on an Android phone and detects and skips ads with Claude Vision. | Python · ADB · Claude |
-| [**Luma**](https://github.com/codebyalvinn/Luma) | Free, no-login web photo booth with 20+ templates; photos are processed in the browser. | HTML · CSS · JavaScript |
-| [**ESP32 Bike Computer**](https://github.com/codebyalvinn/ESP32-bike-computer-by-phone-GPS) | DIY bike computer that uses the phone's GPS and shows live ride stats on an ESP32 display. | C++ · ESP32 |
+| [**RedactSnap**](https://github.com/codebyalvinn/RedactSnap) | macOS menu bar app that captures a screenshot and automatically blurs emails, API keys, phone and card numbers on-device before copying it. | Swift · Apple Vision |
+| [**EmberLedger**](https://github.com/codebyalvinn/EmberLedger-Peatland-Fire-Early-Warning) | Offline-first early-warning dashboard for peatland fire risk in Central Kalimantan, combining weather, hotspot and forest-loss data. | Next.js · TypeScript · Tailwind · MapLibre |
+| [**AI WhatsApp Planner**](https://github.com/codebyalvinn/AI-Whatsapp-Planner) | WhatsApp assistant that turns natural-language messages into structured tasks with an LLM and sends deadline reminders. | Node.js · PostgreSQL · LLM |
+| [**AI Ad Skipper**](https://github.com/codebyalvinn/AI-ad-detector) | Android automation that detects and skips social media ads using AI vision. | Python · ADB · Claude |
+| [**Luma**](https://github.com/codebyalvinn/Luma) | No-login web photo booth with 20+ templates; all photo processing happens in the browser. | HTML · CSS · JavaScript |
+| [**ESP32 Bike Computer**](https://github.com/codebyalvinn/ESP32-bike-computer-by-phone-GPS) | Bike computer that uses the phone's GPS and shows live ride metrics on an ESP32 display. | C++ · ESP32 |
 
----
-
-### 📊 GitHub stats
+## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=codebyalvinn&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codebyalvinn&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=codebyalvinn&hide_border=true&theme=tokyonight" alt="GitHub streak" />
-</div>
-
----
-
-<div align="center">
-
-☕ *Powered by coffee. Most bugs disappear after one.*
-
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=codebyalvinn&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codebyalvinn&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" />
 </div>
